@@ -1,6 +1,7 @@
 import React from "react";
 import { User, Bot, Clock } from "lucide-react";
 
+
 export interface ChatMessageData {
   id: string;
   type: "user" | "bot";
